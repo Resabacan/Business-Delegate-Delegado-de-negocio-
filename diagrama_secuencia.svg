@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+<defs><style>.title{font:bold 24px Arial;fill:#24213a}.name{font:bold 15px Arial;fill:#fff}.msg{font:14px Arial;fill:#302d43}.life{stroke:#8c83a8;stroke-width:2;stroke-dasharray:6 6}.arr{stroke:#4b4661;stroke-width:2;fill:none}.ret{stroke:#6651a3;stroke-width:2;stroke-dasharray:6 4;fill:none}.note{font:13px Arial;fill:#57536a}</style><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="#4b4661"/></marker></defs>
+<rect width="1120" height="760" fill="#fcfbff"/><text x="560" y="42" text-anchor="middle" class="title">Business Delegate — Diagrama de secuencia</text>
+<rect x="65" y="75" width="130" height="42" rx="9" fill="#6651a3"/><text x="130" y="102" text-anchor="middle" class="name">PanelControl</text><rect x="275" y="75" width="130" height="42" rx="9" fill="#6651a3"/><text x="340" y="102" text-anchor="middle" class="name">BusinessDelegate</text><rect x="495" y="75" width="130" height="42" rx="9" fill="#6651a3"/><text x="560" y="102" text-anchor="middle" class="name">ProveedorServicio</text><rect x="735" y="75" width="130" height="42" rx="9" fill="#6651a3"/><text x="800" y="102" text-anchor="middle" class="name">ServicioDiagnostico</text><path class="life" d="M130 117 V440"/><path class="life" d="M340 117 V440"/><path class="life" d="M560 117 V440"/><path class="life" d="M800 117 V440"/>
+<path class="arr" d="M130 155 H340" marker-end="url(#a)"/><text class="msg" x="235" y="145" text-anchor="middle">1. solicitarDiagnostico(id)</text>
+<path class="arr" d="M340 205 H560" marker-end="url(#a)"/><text class="msg" x="450" y="195" text-anchor="middle">2. obtenerServicio()</text>
+<path class="ret" d="M560 245 H340" marker-end="url(#a)"/><text class="msg" x="450" y="237" text-anchor="middle">3. servicio</text>
+<path class="arr" d="M340 300 H800" marker-end="url(#a)"/><text class="msg" x="570" y="290" text-anchor="middle">4. consultarDiagnostico(id)</text>
+<path class="ret" d="M800 345 H340" marker-end="url(#a)"/><text class="msg" x="570" y="337" text-anchor="middle">5. Diagnostico</text>
+<path class="ret" d="M340 405 H130" marker-end="url(#a)"/><text class="msg" x="235" y="395" text-anchor="middle">6. respuesta de negocio</text>
+<rect x="90" y="475" width="940" height="100" rx="12" fill="#f2edff" stroke="#b6a8df"/>
+<text x="115" y="505" class="msg">Escenario alternativo: si el proveedor no encuentra el servicio o el servicio falla,</text>
+<text x="115" y="532" class="msg">BusinessDelegate captura la excepción y devuelve un mensaje controlado al cliente.</text>
+<text x="560" y="650" text-anchor="middle" class="note">La secuencia muestra el camino exitoso; los escenarios de error están probados en Principal.java.</text>
+</svg>

@@ -1,0 +1,15 @@
+COMPILACIÓN: CORRECTA
+EJECUCIÓN: CORRECTA
+
+=== CASO 1: SERVICIO DISPONIBLE ===
+Solicitud completada.
+Diagnóstico del carrito: TENDAK-2WD-01
+Estado: Operativo
+Voltaje de batería: 7.4 V
+Distancia al obstáculo: 32 cm
+
+=== CASO 2: SERVICIO NO DISPONIBLE ===
+No fue posible completar el diagnóstico: El servicio de diagnóstico no está disponible.
+
+=== CASO 3: FALLA DEL SERVICIO ===
+No fue posible completar el diagnóstico: El servicio de diagnóstico presentó un error interno.
